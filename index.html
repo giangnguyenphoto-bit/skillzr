@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hệ sinh thái 206 Skills — Antigravity</title>
+    <meta
+      name="description"
+      content="Danh mục 206 Antigravity Skills phân bổ theo 14 nhóm chuyên môn từ dựng video, sản xuất phim ngắn AI, biên kịch, đạo diễn đến marketing và chiến lược 3C."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a href="#top" class="brand" aria-label="Antigravity Skills — Trang chủ">
+          <span class="brand-mark" aria-hidden="true">/</span>
+          <span>Antigravity Skills</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Điều hướng chính">
+          <a class="nav-link" href="#tong-quan">Tổng quan</a>
+          <a class="nav-link" href="#chuyen-khoa">14 nhóm</a>
+          <a class="nav-link" href="#danh-muc">Danh mục 206</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button type="button" class="nav-search-btn" id="nav-search-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8" />
+              <path d="m21 21-4.3-4.3" />
+            </svg>
+            <span>Tra cứu</span>
+            <kbd class="keycap">/</kbd>
+          </button>
+
+          <button
+            type="button"
+            class="menu-toggle"
+            id="menu-toggle"
+            aria-label="Mở menu điều hướng"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 7h16" />
+              <path d="M4 12h16" />
+              <path d="M4 17h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <nav class="mobile-menu" id="mobile-menu" aria-label="Menu di động">
+      <a class="nav-link" href="#tong-quan">Tổng quan</a>
+      <a class="nav-link" href="#chuyen-khoa">14 nhóm tính năng</a>
+      <a class="nav-link" href="#danh-muc">Danh mục 206 skills</a>
+    </nav>
+
+    <main id="top">
+      <!-- Hero -->
+      <section class="hero" aria-labelledby="hero-heading">
+        <div class="hero-scene" aria-hidden="true">
+          <img
+            class="hero-scene-img"
+            src="./assets/hero-desk.webp"
+            alt="Góc bàn điều phối sáng tạo với bảng phân cảnh, thẻ mục lục đánh số và clapperboard trên nền giấy kem ấm"
+            width="1376"
+            height="768"
+            fetchpriority="high"
+          />
+        </div>
+
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <h1 class="hero-title reveal" id="hero-heading">
+              206 kỹ năng dựng phim, biên kịch và tăng trưởng
+            </h1>
+            <p class="hero-sub reveal reveal-d1">
+              Toàn bộ 139 Custom, 53 Plugin và 14 Built-in Skills trên hệ thống Antigravity — sắp xếp theo 14 nhóm công đoạn để tra cứu nhanh và gọi thẳng bằng một lệnh slash
+            </p>
+            <div class="hero-actions reveal reveal-d2">
+              <a class="btn btn-primary" href="#danh-muc">Mở danh mục 206 skills</a>
+              <a class="btn btn-secondary" href="#tong-quan">Xem phân bổ 14 nhóm</a>
+            </div>
+          </div>
+
+          <!-- Rising Interactive Product Preview -->
+          <div class="hero-preview reveal reveal-d3" aria-label="Bản xem trước bảng tra cứu kỹ năng">
+            <div class="preview-bar">
+              <div class="preview-bar-left">
+                <div class="preview-dots" aria-hidden="true">
+                  <span></span><span></span><span></span>
+                </div>
+                <span class="preview-title">danh_muc_toan_bo_skills · 001–206</span>
+              </div>
+              <div class="preview-tabs" id="preview-tabs" role="tablist" aria-label="Nhóm tiêu biểu"></div>
+            </div>
+
+            <div class="preview-body">
+              <div class="preview-list" id="preview-list"></div>
+              <div class="preview-footer">
+                <span>Nhấn phím <kbd class="keycap">/</kbd> bất cứ lúc nào để tìm nhanh trong toàn bộ 206 kỹ năng</span>
+                <a class="text-link" href="#danh-muc">
+                  <span>Xem đủ 206 mục</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14" />
+                    <path d="m12 5 7 7-7 7" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 1: Overview Metrics, 14-Group Distribution Chart & 3 Sources -->
+      <section class="section" id="tong-quan" aria-labelledby="overview-heading">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-index mono">01 · Tổng quan hệ thống</div>
+            <h2 class="section-title" id="overview-heading">
+              Ba nguồn hợp nhất trong một mục lục thống nhất
+            </h2>
+            <p class="section-lead">
+              Mỗi kỹ năng đều được đánh mã từ 001 đến 206, phân loại rõ thư mục nguồn và đi kèm câu lệnh mẫu sẵn sàng sao chép.
+            </p>
+          </div>
+
+          <div class="stats-grid">
+            <div class="stat-card">
+              <span class="stat-label">Tổng số kỹ năng</span>
+              <span class="stat-value is-accent tabular">206</span>
+              <span class="stat-meta">14 nhóm · mã 001–206</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-label">Custom Skills</span>
+              <span class="stat-value tabular">139</span>
+              <span class="stat-meta">67,5% · sản xuất video &amp; phim AI</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-label">Plugin Skills</span>
+              <span class="stat-value tabular">53</span>
+              <span class="stat-meta">32 Marketing · 19 3C · 2 Docs</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-label">Built-in Skills</span>
+              <span class="stat-value tabular">14</span>
+              <span class="stat-meta">Điều phối Agent, Workflow &amp; Swarm</span>
+            </div>
+          </div>
+
+          <div class="overview-split">
+            <div class="panel">
+              <div class="panel-head">
+                <h3 class="panel-title">Phân bổ 206 skills theo 14 nhóm</h3>
+                <span class="panel-note">Bấm vào một hàng để lọc ngay</span>
+              </div>
+              <div class="bar-chart" id="bar-chart" role="list" aria-label="Biểu đồ số lượng skill theo 14 nhóm"></div>
+            </div>
+
+            <div class="panel">
+              <div class="panel-head">
+                <h3 class="panel-title">Cấu trúc 3 nguồn và cách gọi</h3>
+              </div>
+
+              <div class="source-stack">
+                <div class="source-item">
+                  <div class="source-top">
+                    <span class="source-name">Custom Skills</span>
+                    <span class="source-num tabular">139</span>
+                  </div>
+                  <code class="source-path">~/.gemini/config/skills</code>
+                  <p class="source-desc">
+                    Dựng video thực tế, tự động xuất dự án CapCut &amp; 3D, phim ngắn AI (Seedance, MiniMax H3, Kling, Vidu, ComfyUI), thiết kế slide và khử mùi UI bằng unslop.
+                  </p>
+                </div>
+
+                <div class="source-item">
+                  <div class="source-top">
+                    <span class="source-name">Plugin Skills</span>
+                    <span class="source-num tabular">53</span>
+                  </div>
+                  <code class="source-path">~/.gemini/config/plugins</code>
+                  <p class="source-desc">
+                    Gồm Boring Marketing (32), Masterplan Agent về audit &amp; quy trình 3C (19) và Google Workspace cho Docs &amp; Drive (2).
+                  </p>
+                </div>
+
+                <div class="source-item">
+                  <div class="source-top">
+                    <span class="source-name">Antigravity Built-in</span>
+                    <span class="source-num tabular">14</span>
+                  </div>
+                  <code class="source-path">~/.gemini/antigravity/builtin/skills</code>
+                  <p class="source-desc">
+                    Bộ công cụ lõi để lập lịch tự động, viết workflow Python, quản lý plugin, vẽ giao diện tương tác và điều phối bầy đàn Swarm.
+                  </p>
+                </div>
+              </div>
+
+              <div class="activation-box">
+                <h4 class="activation-title">Hai cách kích hoạt trực tiếp</h4>
+                <p class="activation-copy">
+                  Gọi đúng cú pháp slash hoặc mô tả công việc bằng tiếng Việt tự nhiên. Bấm lệnh bên dưới để sao chép nhanh:
+                </p>
+                <div class="activation-examples">
+                  <button type="button" class="cmd-chip" data-quick-cmd="/edit-talking-head"><span class="slash">/</span>edit-talking-head</button>
+                  <button type="button" class="cmd-chip" data-quick-cmd="/capcut-auto-edit"><span class="slash">/</span>capcut-auto-edit</button>
+                  <button type="button" class="cmd-chip" data-quick-cmd="/short-drama-factory"><span class="slash">/</span>short-drama-factory</button>
+                  <button type="button" class="cmd-chip" data-quick-cmd="/seo-content"><span class="slash">/</span>seo-content</button>
+                  <button type="button" class="cmd-chip" data-quick-cmd="/masterplan-agent:research"><span class="slash">/</span>masterplan-agent:research</button>
+                  <button type="button" class="cmd-chip" data-quick-cmd="/unslop"><span class="slash">/</span>unslop</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 2: 4 Operational Pillars covering 14 Groups -->
+      <section class="section" id="chuyen-khoa" aria-labelledby="pillars-heading">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-index mono">02 · 14 nhóm chuyên môn</div>
+            <h2 class="section-title" id="pillars-heading">
+              Bốn mảng công việc chính phủ kín quy trình
+            </h2>
+            <p class="section-lead">
+              Mười bốn nhóm được gom thành bốn mảng tác nghiệp rõ ràng. Chọn bất kỳ nhóm nào để nhảy thẳng xuống danh sách chi tiết bên dưới.
+            </p>
+          </div>
+
+          <div class="pillars-grid" id="pillars-grid"></div>
+        </div>
+      </section>
+
+      <!-- Section 3: Full 206 Skills Interactive Catalog -->
+      <section class="catalog-section" id="danh-muc" aria-labelledby="catalog-heading">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-index mono">03 · Danh mục đầy đủ 001–206</div>
+            <h2 class="section-title" id="catalog-heading">
+              Tra cứu kỹ năng và sao chép câu lệnh mẫu
+            </h2>
+            <p class="section-lead">
+              Tìm theo tên skill, công đoạn hoặc từ khóa không dấu; bấm vào tên lệnh để sao chép slash command, hoặc bấm nút bên phải để lấy trọn câu lệnh ví dụ.
+            </p>
+          </div>
+
+          <div class="catalog-shell">
+            <aside class="catalog-sidebar" aria-label="Bộ lọc danh mục">
+              <div class="sidebar-section">
+                <p class="sidebar-label">Nguồn cài đặt</p>
+                <div class="source-pills" id="sidebar-sources"></div>
+              </div>
+
+              <div class="sidebar-section">
+                <p class="sidebar-label">14 nhóm tính năng</p>
+                <div class="sidebar-nav" id="sidebar-groups"></div>
+              </div>
+            </aside>
+
+            <div class="catalog-main">
+              <div class="catalog-toolbar">
+                <div class="search-wrap">
+                  <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="11" cy="11" r="8" />
+                    <path d="m21 21-4.3-4.3" />
+                  </svg>
+                  <label for="catalog-search" class="sr-only">Tìm kiếm trong 206 skills</label>
+                  <input
+                    type="search"
+                    id="catalog-search"
+                    class="search-input"
+                    placeholder="Tìm tên skill, Seedance, CapCut, SEO, 3C"
+                    autocomplete="off"
+                  />
+                  <button type="button" class="search-clear" id="search-clear" aria-label="Xóa từ khóa" hidden>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M18 6 6 18" />
+                      <path d="m6 6 12 12" />
+                    </svg>
+                  </button>
+                </div>
+
+                <select class="mobile-group-select" id="mobile-group-select" aria-label="Chọn nhóm kỹ năng"></select>
+
+                <div class="toolbar-right">
+                  <span class="result-count tabular" id="result-count">206 / 206 skills</span>
+                  <div class="view-toggle" role="group" aria-label="Chế độ hiển thị">
+                    <button type="button" class="view-btn" data-view="table" aria-pressed="true">Bảng</button>
+                    <button type="button" class="view-btn" data-view="cards" aria-pressed="false">Thẻ</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="group-banner" id="group-banner" hidden>
+                <div>
+                  <h3 class="group-banner-title" id="group-banner-title"></h3>
+                  <p class="group-banner-desc" id="group-banner-desc"></p>
+                </div>
+                <button type="button" class="reset-link" id="reset-group-btn">Xem tất cả 14 nhóm</button>
+              </div>
+
+              <div class="skills-table-wrap" id="skills-table-wrap">
+                <table class="skills-table">
+                  <thead>
+                    <tr>
+                      <th scope="col">Mã</th>
+                      <th scope="col">Kỹ năng &amp; phân loại</th>
+                      <th scope="col">Tính năng chính và ví dụ sử dụng</th>
+                      <th scope="col">Thao tác</th>
+                    </tr>
+                  </thead>
+                  <tbody id="skills-tbody"></tbody>
+                </table>
+              </div>
+
+              <div class="skills-cards" id="skills-cards" hidden></div>
+
+              <div class="empty-state" id="empty-state" hidden>
+                <p class="empty-title">Không tìm thấy kỹ năng khớp bộ lọc</p>
+                <p class="empty-desc">Thử từ khóa ngắn hơn hoặc đặt lại bộ lọc nhóm và nguồn cài đặt.</p>
+                <button type="button" class="btn btn-secondary" id="empty-reset-btn">Đặt lại bộ lọc</button>
+              </div>
+
+              <div class="catalog-more" id="catalog-more" hidden>
+                <span class="catalog-more-meta tabular" id="catalog-more-meta"></span>
+                <div style="display: flex; gap: 8px;">
+                  <button type="button" class="btn btn-secondary" id="show-more-btn" style="height: 36px; padding-inline: 14px;">Xem thêm 50 mục</button>
+                  <button type="button" class="btn btn-primary" id="show-all-btn" style="height: 36px; padding-inline: 14px;">Hiện toàn bộ</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <a href="#top" class="brand">
+            <span class="brand-mark" aria-hidden="true">/</span>
+            <span>Antigravity Skills</span>
+          </a>
+          <p class="footer-meta">
+            Mục lục 206 kỹ năng đồng bộ từ danh_muc_toan_bo_skills.md · Thiết kế theo phương pháp unslop của @heydamir (CC BY 4.0)
+          </p>
+        </div>
+        <div class="footer-links">
+          <a href="#tong-quan">Tổng quan</a>
+          <a href="#chuyen-khoa">14 nhóm</a>
+          <a href="#danh-muc">Tra cứu 206 skills</a>
+          <a href="#top">Lên đầu trang</a>
+        </div>
+      </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="./data/skills-data.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
