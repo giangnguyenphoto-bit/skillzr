@@ -18,8 +18,8 @@
     },
     {
       id: "marketing",
-      label: "Marketing & 3C",
-      ids: [134, 141, 148, 195, 200],
+      label: "Growth & Marketing",
+      ids: [207, 208, 209, 148, 200],
     },
     {
       id: "system",
@@ -28,7 +28,7 @@
     },
   ];
 
-  // 4 operational pillars spanning all 14 groups cleanly (paired by height for balanced rhythm)
+  // 4 operational pillars spanning all 16 groups cleanly (paired by height for balanced rhythm)
   const PILLARS = [
     {
       title: "Dựng video thực tế, CapCut và 3D",
@@ -36,9 +36,9 @@
       groupIds: [1, 11],
     },
     {
-      title: "Marketing thực chiến và chiến lược 3C",
-      desc: "Kết hợp bộ Boring Marketing (SEO/GEO, quảng cáo Meta/Google, landing page, săn khách hàng) với Masterplan Agent để audit số liệu thực tế và lập kế hoạch 3C.",
-      groupIds: [8, 13],
+      title: "Marketing, Growth, SEO, CRO và 3C",
+      desc: "Kết hợp Marketing Skills (53), Boring Marketing (32), Masterplan Agent 3C (19) và Last30Days (1) từ nghiên cứu đa kênh 30 ngày đến tối ưu chuyển đổi và RevOps.",
+      groupIds: [8, 13, 15, 16],
     },
     {
       title: "Xưởng phim ngắn AI, biên kịch và đạo diễn",
@@ -289,7 +289,7 @@
       const allBtn = `
         <button type="button" class="filter-row" data-group="all" aria-pressed="${state.groupId === "all"}">
           <span class="f-code">00</span>
-          <span class="f-name">Tất cả 14 nhóm</span>
+          <span class="f-name">Tất cả ${groups.length} nhóm</span>
           <span class="f-count tabular">${total}</span>
         </button>
       `;
@@ -310,7 +310,7 @@
     if (mobileGroupSelect && mobileGroupSelect.options.length === 0) {
       const optAll = document.createElement("option");
       optAll.value = "all";
-      optAll.textContent = `Tất cả 14 nhóm (${total})`;
+      optAll.textContent = `Tất cả ${groups.length} nhóm (${total})`;
       mobileGroupSelect.appendChild(optAll);
       for (const g of groups) {
         const opt = document.createElement("option");

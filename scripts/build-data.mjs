@@ -46,6 +46,8 @@ function shortGroupLabel(id, fullName) {
     12: "Slide thuyết trình",
     13: "Masterplan Agent 3C",
     14: "Thiết kế UI & Unslop",
+    15: "Nghiên cứu 30 ngày",
+    16: "Marketing Skills",
   };
   return map[id] || fullName;
 }
@@ -54,11 +56,17 @@ function detectSource(rawCell) {
   if (rawCell.includes("/.gemini/antigravity/builtin/skills/")) {
     return { key: "builtin", label: "Built-in", sublabel: "Antigravity Built-in" };
   }
+  if (rawCell.includes("/.gemini/config/plugins/marketing-skills/")) {
+    return { key: "plugin", label: "Plugin", sublabel: "Marketing Skills" };
+  }
   if (rawCell.includes("/.gemini/config/plugins/boring-marketing/")) {
     return { key: "plugin", label: "Plugin", sublabel: "Boring Marketing" };
   }
   if (rawCell.includes("/.gemini/config/plugins/masterplan-agent/")) {
     return { key: "plugin", label: "Plugin", sublabel: "Masterplan Agent" };
+  }
+  if (rawCell.includes("/.gemini/config/plugins/last30days/")) {
+    return { key: "plugin", label: "Plugin", sublabel: "Last30Days" };
   }
   if (
     rawCell.includes("/.gemini/config/plugins/gdocs/") ||
@@ -73,6 +81,7 @@ function extractCommand(name, example, sourceSublabel) {
   const m = example.match(/\/[a-z0-9_:-]+/i);
   if (m) return m[0];
   if (sourceSublabel === "Masterplan Agent") return `/masterplan-agent:${name}`;
+  if (sourceSublabel === "Marketing Skills") return `/marketing-skills:${name}`;
   return `/${name}`;
 }
 
@@ -184,9 +193,11 @@ for (const line of lines) {
 
 const sourceCounts = { custom: 0, plugin: 0, builtin: 0 };
 const pluginBreakdown = {
+  "Marketing Skills": 0,
   "Boring Marketing": 0,
   "Masterplan Agent": 0,
   "Google Workspace": 0,
+  Last30Days: 0,
 };
 for (const s of skills) {
   sourceCounts[s.sourceKey] += 1;
